@@ -1,0 +1,20 @@
+{
+  "name": "starry-night-gallery",
+  "interface": {
+    "displayName": "星月夜名画背景"
+  },
+  "plugins": [
+    {
+      "name": "starry-night",
+      "source": {
+        "source": "local",
+        "path": "./plugins/starry-night"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

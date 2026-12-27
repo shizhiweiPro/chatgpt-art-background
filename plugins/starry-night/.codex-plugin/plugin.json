@@ -1,0 +1,14 @@
+{
+  "name": "starry-night",
+  "version": "5.0.0",
+  "description": "Launch the bundled Starry Night animated art background for ChatGPT on Windows 11 x64.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "星月夜 · ChatGPT 名画背景",
+    "shortDescription": "在 Windows 上打开名画动态背景",
+    "longDescription": "内置 11 幅名画，支持自选图片、调节流速与亮度。安装后说「打开星月夜背景」。",
+    "defaultPrompt": [
+      "打开星月夜背景"
+    ]
+  }
+}
