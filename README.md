@@ -1,6 +1,6 @@
 # 星月夜 · ChatGPT 桌面版名画动态背景
 
-**[免费下载 Windows 11 x64 便携版](https://github.com/shizhiweiPro/chatgpt-art-background/releases/latest/download/StarryNight-Windows-x64.zip)** · [8 秒换画预览](https://github.com/shizhiweiPro/chatgpt-art-background/releases/latest/download/Preview.mp4) · [English](#english)
+**[直接下载 EXE](https://github.com/shizhiweiPro/chatgpt-art-background/releases/latest/download/StarryNight.exe)** · **[免费下载 Windows 11 x64 便携版](https://github.com/shizhiweiPro/chatgpt-art-background/releases/latest/download/StarryNight-Windows-x64.zip)** · [8 秒换画预览](https://github.com/shizhiweiPro/chatgpt-art-background/releases/latest/download/Preview.mp4) · [English](#english)
 
 给 ChatGPT 聊天窗口换上梵高的星空背景，让《星月夜》里的星光缓缓流动。想要更淡的底色，可以切换到莫奈《睡莲》，再点「阅读」淡化文字背后的画面。
 
