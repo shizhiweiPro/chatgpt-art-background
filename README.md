@@ -1,6 +1,6 @@
 # 星月夜 · ChatGPT 桌面版名画动态背景
 
-**[免费下载 Windows 11 x64 便携版](https://github.com/shizhiweiPro/chatgpt-art-background/releases/latest/download/StarryNight-Windows-x64.zip)** · [44 秒效果预览](https://github.com/shizhiweiPro/chatgpt-art-background/releases/latest/download/Preview.mp4) · [English](#english)
+**[免费下载 Windows 11 x64 便携版](https://github.com/shizhiweiPro/chatgpt-art-background/releases/latest/download/StarryNight-Windows-x64.zip)** · [8 秒换画预览](https://github.com/shizhiweiPro/chatgpt-art-background/releases/latest/download/Preview.mp4) · [English](#english)
 
 给 ChatGPT 聊天窗口换上梵高的星空背景，让《星月夜》里的星光缓缓流动。想要更淡的底色，可以切换到莫奈《睡莲》，再点「阅读」淡化文字背后的画面。
 
@@ -15,6 +15,13 @@
 3. 点击「收至托盘」保留背景。单击托盘里的月亮图标可以再次调节，点「退出」关闭程序。
 
 > 请下载 **StarryNight-Windows-x64.zip**。GitHub 的 Code → Download ZIP 和 Source code 压缩包不含程序。发布版未签名，可在[版本页](https://github.com/shizhiweiPro/chatgpt-art-background/releases/latest)核对 SHA-256。
+
+## 5.0 版使用方法
+
+- 在「更多设置 → 选择本地背景图片…」中导入 PNG、JPEG、BMP 或 TIFF。程序在本机保存一份副本，之后可用「使用上次自选背景」切回来。
+- 在「更多设置 → 开机自启动」勾选或取消。默认关闭，开启后在当前 Windows 用户下次登录时收至托盘。请把 EXE 放到固定目录后再开启。
+- 新版的 1.00× 对应 4.0 版的 2.00×。0 仍为静止。
+- 手动换画时，旧画淡出，中央光环勾出 ChatGPT 标志，随后新画淡入。过渡约 1.6 秒，启动时直接显示上次的背景。
 
 ## 11 幅名画可选
 
@@ -45,6 +52,8 @@
 ## English
 
 **[Download for Windows 11 x64](https://github.com/shizhiweiPro/chatgpt-art-background/releases/latest/download/StarryNight-Windows-x64.zip)** · [Watch the preview](https://github.com/shizhiweiPro/chatgpt-art-background/releases/latest/download/Preview.mp4) · [Releases and SHA-256 checksums](https://github.com/shizhiweiPro/chatgpt-art-background/releases/latest)
+
+Use **更多设置** to import a local wallpaper or opt into launch at login. Changing wallpapers plays a 1.6-second light ring and ChatGPT logo transition. Version 5 runs at twice the previous animation speed.
 
 Customize your ChatGPT desktop background with Van Gogh’s *The Starry Night* or *Sunflowers*, Monet’s *Water Lilies*, Hokusai’s *The Great Wave off Kanagawa* and seven more paintings.
 
